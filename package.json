@@ -10,9 +10,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@ionic/cli": "^7.2.1",
+    "@ionic/react": "^8.7.5",
     "@tailwindcss/vite": "^4.1.14",
+    "ionicons": "^8.0.13",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-ionicons": "^4.2.1",
     "react-router-dom": "^7.9.3",
     "tailwindcss": "^4.1.14"
   },
